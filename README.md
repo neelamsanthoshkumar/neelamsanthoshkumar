@@ -10,7 +10,9 @@ AI/ML Data Quality & Annotation at Amazon Robotics — 8+ years building trainin
 - **Open source** — contributing fixes across Python and TypeScript ecosystems
 
 ## Stack
-Python · TypeScript · JavaScript · React · Node.js · SQL · HTML/CSS · Testing & documentation
+Python · SQL · AI/ML data quality & annotation · Human-in-the-loop systems
+
+Currently learning TypeScript/JavaScript through open-source contributions.
 
 ## Connect
 - LinkedIn: https://in.linkedin.com/in/santhosh-kumar-neelam
