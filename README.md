@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Santhosh Kumar Neelam 👋
 
-<!--
-**neelamsanthoshkumar/neelamsanthoshkumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Data Quality & Annotation at Amazon Robotics — 8+ years building training data and human-in-the-loop systems. SME & nesting support. Certified ScrumMaster®.
 
-Here are some ideas to get you started:
+📍 Hyderabad, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+- **AI Talks Telugu** — Telugu YouTube channel explaining AI tools and how things work
+- **FreshersBlog** — https://freshersblog.com — fresher job openings and career updates
+- **Open source** — contributing fixes across Python and TypeScript ecosystems
+
+## Stack
+Python · TypeScript · JavaScript · React · Node.js · SQL · HTML/CSS · Testing & documentation
+
+## Connect
+- LinkedIn: https://in.linkedin.com/in/santhosh-kumar-neelam
+- Website: https://freshersblog.com
